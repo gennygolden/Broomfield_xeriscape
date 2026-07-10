@@ -15,6 +15,7 @@ Planning and documentation for converting our back yard in Broomfield, CO to a x
 |---|---|
 | `denver_xeriscape_palettes.html` | Plant color palette ideas for the Denver-metro area |
 | `denver_xeriscape_planting_tips.html` | Planting guide and soil amendment tips |
+| `resources.html` | Reference links collected while planning and designing the project |
 
 Open the `.html` files directly in a browser to view them.
 
