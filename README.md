@@ -4,9 +4,9 @@ Planning and documentation for converting our back yard in Broomfield, CO to a x
 
 ## Goals
 
-- Reduce turf area and overall water use
-- Choose plants suited to Colorado's Front Range climate (semi-arid, ~15" annual precip, clay soil, high UV, hardiness zone ~5b/6a)
-- Keep the space attractive and usable year-round
+- **Primary driver: reduce yard maintenance and effort** — no more mowing, weed-eating, and de-weeding all summer
+- Choose low-water, low-maintenance plants suited to Colorado's Front Range climate (semi-arid, ~15" annual precip, clay soil, high UV, hardiness zone ~5b/6a), favoring low-maintenance over strictly low-water when the two trade off
+- Keep the space attractive and usable year-round, inviting to humans, pollinators, and birds (without creating a nesting habitat)
 - Track costs, timeline, and sourcing so the project stays organized from planning through installation
 
 ## Repo Contents
